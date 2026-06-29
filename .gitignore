@@ -1,0 +1,41 @@
+# ML-modeller og checkpoints (for store for git)
+models/
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+dist/
+.next/
+
+# Rombilde og GLB-filer (personvern + størrelse)
+examples/*/camera.jpg
+examples/*/input.glb
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output fra pipeline
+output/
+jobs/
+
+# Redis dump
+dump.rdb
