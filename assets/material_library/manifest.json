@@ -1,0 +1,149 @@
+{
+  "version": "0.1.0",
+  "description": "PBR material presets for room enhancement. All colors in linear RGB [0-1].",
+  "presets": [
+    {
+      "name": "white_wall",
+      "applicable_classes": ["wall", "ceiling"],
+      "base_color_factor": [0.88, 0.87, 0.84, 1.0],
+      "roughness_factor": 0.85,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#E0DED7",
+      "reference_color_lab": [88.5, 0.5, 3.2],
+      "texture_path": null
+    },
+    {
+      "name": "off_white_wall",
+      "applicable_classes": ["wall"],
+      "base_color_factor": [0.80, 0.79, 0.76, 1.0],
+      "roughness_factor": 0.85,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#CCCAC1",
+      "reference_color_lab": [80.2, 0.3, 4.1],
+      "texture_path": null
+    },
+    {
+      "name": "gray_carpet",
+      "applicable_classes": ["floor"],
+      "base_color_factor": [0.42, 0.42, 0.40, 1.0],
+      "roughness_factor": 0.95,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#6B6B66",
+      "reference_color_lab": [43.5, 0.0, 2.1],
+      "texture_path": "carpets/gray_carpet_512.jpg"
+    },
+    {
+      "name": "blue_carpet",
+      "applicable_classes": ["floor"],
+      "base_color_factor": [0.20, 0.25, 0.45, 1.0],
+      "roughness_factor": 0.95,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#333972",
+      "reference_color_lab": [24.1, 14.2, -35.8],
+      "texture_path": "carpets/blue_carpet_512.jpg"
+    },
+    {
+      "name": "light_wood",
+      "applicable_classes": ["table_top"],
+      "base_color_factor": [0.72, 0.55, 0.31, 1.0],
+      "roughness_factor": 0.60,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#B88C4F",
+      "reference_color_lab": [59.4, 7.2, 34.8],
+      "texture_path": "woods/light_oak_512.jpg"
+    },
+    {
+      "name": "medium_wood",
+      "applicable_classes": ["table_top"],
+      "base_color_factor": [0.45, 0.30, 0.15, 1.0],
+      "roughness_factor": 0.65,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#724D26",
+      "reference_color_lab": [34.2, 11.5, 27.3],
+      "texture_path": "woods/medium_oak_512.jpg"
+    },
+    {
+      "name": "black_fabric",
+      "applicable_classes": ["chair"],
+      "base_color_factor": [0.06, 0.06, 0.07, 1.0],
+      "roughness_factor": 0.90,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#101012",
+      "reference_color_lab": [4.5, 0.2, -1.1],
+      "texture_path": "fabrics/black_fabric_512.jpg"
+    },
+    {
+      "name": "gray_fabric",
+      "applicable_classes": ["chair"],
+      "base_color_factor": [0.35, 0.35, 0.36, 1.0],
+      "roughness_factor": 0.90,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#59595C",
+      "reference_color_lab": [37.8, 0.1, -1.5],
+      "texture_path": "fabrics/gray_fabric_512.jpg"
+    },
+    {
+      "name": "dark_screen_glass",
+      "applicable_classes": ["screen", "glass"],
+      "base_color_factor": [0.02, 0.025, 0.03, 1.0],
+      "roughness_factor": 0.20,
+      "metallic_factor": 0.05,
+      "emissive_factor": [0.01, 0.015, 0.02],
+      "reference_color_hex": "#050608",
+      "reference_color_lab": [1.8, 0.1, -1.2],
+      "texture_path": null
+    },
+    {
+      "name": "brushed_metal",
+      "applicable_classes": ["table_leg", "control_panel"],
+      "base_color_factor": [0.55, 0.55, 0.55, 1.0],
+      "roughness_factor": 0.40,
+      "metallic_factor": 0.90,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#8C8C8C",
+      "reference_color_lab": [56.6, 0.0, 0.0],
+      "texture_path": null
+    },
+    {
+      "name": "white_plastic",
+      "applicable_classes": ["table_leg", "control_panel"],
+      "base_color_factor": [0.85, 0.85, 0.85, 1.0],
+      "roughness_factor": 0.50,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#D9D9D9",
+      "reference_color_lab": [85.7, 0.0, 0.0],
+      "texture_path": null
+    },
+    {
+      "name": "green_plant",
+      "applicable_classes": ["plant"],
+      "base_color_factor": [0.15, 0.40, 0.10, 1.0],
+      "roughness_factor": 0.80,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.0, 0.0, 0.0],
+      "reference_color_hex": "#266619",
+      "reference_color_lab": [37.9, -28.5, 26.1],
+      "texture_path": null
+    },
+    {
+      "name": "warm_led",
+      "applicable_classes": ["light"],
+      "base_color_factor": [1.0, 0.95, 0.80, 1.0],
+      "roughness_factor": 0.5,
+      "metallic_factor": 0.0,
+      "emissive_factor": [0.8, 0.75, 0.55],
+      "reference_color_hex": "#FFF2CC",
+      "reference_color_lab": [96.2, -2.1, 17.4],
+      "texture_path": null
+    }
+  ]
+}

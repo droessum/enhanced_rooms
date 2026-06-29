@@ -1,0 +1,15 @@
+{
+  "_comment": "Fyll inn dine faktiske kameraverdier her. Disse er eksempel-verdier for et 1920x1080 wide-angle kamera.",
+  "image_width": 1920,
+  "image_height": 1080,
+  "camera_matrix": [
+    [1200.0, 0.0,    960.0],
+    [0.0,    1200.0, 540.0],
+    [0.0,    0.0,    1.0  ]
+  ],
+  "_comment_matrix": "Format: [[fx, 0, cx], [0, fy, cy], [0, 0, 1]]. fx/fy = focal length i piksler. cx/cy = principal point (typisk bildets midtpunkt).",
+  "distortion_coefficients": [0.0, 0.0, 0.0, 0.0, 0.0],
+  "_comment_dist": "Format: [k1, k2, p1, p2, k3]. Sett alle til 0 hvis ukjent. Positive k1/k2 = barrel distortion.",
+  "coordinate_system": "opencv",
+  "_comment_coords": "opencv: Y peker ned, Z peker ut av kamera. Se camera_alignment.py for konvertering til glTF."
+}

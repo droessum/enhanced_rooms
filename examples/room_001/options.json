@@ -1,0 +1,18 @@
+{
+  "_comment": "Eksempel-options for en balanced pipeline-kjøring av room_001.",
+  "pipeline": "balanced",
+  "quality": "medium",
+  "use_cache": true,
+  "allow_projection": false,
+  "manual_asset_mapping": {},
+  "privacy": {
+    "blur_people": true,
+    "delete_input_image_after_hours": 24,
+    "allow_external_model_calls": false
+  },
+  "camera": {
+    "intrinsics_known": true,
+    "fov_degrees": null,
+    "pose": null
+  }
+}

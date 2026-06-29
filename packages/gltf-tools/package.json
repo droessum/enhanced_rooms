@@ -1,0 +1,21 @@
+{
+  "name": "@workspace-room-enhancer/gltf-tools",
+  "version": "0.1.0",
+  "description": "Node.js scripts for GLB inspection and material application using glTF-Transform",
+  "type": "module",
+  "scripts": {
+    "build":    "tsc",
+    "inspect":  "node dist/inspect.js",
+    "apply":    "node dist/apply_materials.js",
+    "optimize": "node dist/optimize.js"
+  },
+  "dependencies": {
+    "@gltf-transform/core":       "^4.4.0",
+    "@gltf-transform/extensions": "^4.4.0",
+    "@gltf-transform/functions":  "^4.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

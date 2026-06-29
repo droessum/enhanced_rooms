@@ -1,0 +1,20 @@
+{
+  "_comment": "Manuell mapping fra node-/materialnavn til semantic class. Brukes når automatisk klassifisering feiler eller er usikker. Confidence settes til 1.0 for alle overrides.",
+  "nodes": {
+    "_comment": "Fyll inn faktiske node-navn fra din GLB her (kjør inspect.ts for å se dem).",
+    "Mesh_0007":   "chair",
+    "Mesh_0007_1": "chair",
+    "Mesh_0007_2": "chair",
+    "Cylinder001":  "table_leg",
+    "Cylinder002":  "table_leg",
+    "Object_2":     "table_top",
+    "Object_3":     "table_top",
+    "3MFMeshParent_3": "unknown"
+  },
+  "materials": {
+    "_comment": "Override materialklasse. Brukes i conjunction med nodes-overrides.",
+    "Material_0.008": "black_fabric",
+    "Material.001":   "white_wall",
+    "Material1":      "gray_carpet"
+  }
+}
